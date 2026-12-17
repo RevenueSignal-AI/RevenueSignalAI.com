@@ -9,7 +9,7 @@ self.__BUILD_MANIFEST = {
     "static/chunks/b31d7e35b643a688.js"
   ],
   "/apps": [
-    "static/chunks/65df54e42a2b4ffc.js"
+    "static/chunks/6ab042be65889445.js"
   ],
   "__rewrites": {
     "afterFiles": [],
