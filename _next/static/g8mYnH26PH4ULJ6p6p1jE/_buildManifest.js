@@ -1,15 +1,15 @@
 self.__BUILD_MANIFEST = {
   "/": [
-    "static/chunks/138efc2d1ed646d2.js"
+    "static/chunks/0794e343e322f84e.js"
   ],
   "/_error": [
     "static/chunks/57b7dcb0e145d1cf.js"
   ],
   "/ai-training": [
-    "static/chunks/1b0ec5c6ff10d0d5.js"
+    "static/chunks/b31d7e35b643a688.js"
   ],
   "/apps": [
-    "static/chunks/c1db3934d9323619.js"
+    "static/chunks/dbed7a9449a5f9b6.js"
   ],
   "__rewrites": {
     "afterFiles": [],
